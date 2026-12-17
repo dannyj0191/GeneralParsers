@@ -3,7 +3,7 @@ kind: Plugin
 metadata:
   author: langbot-team
   name: GeneralParsers
-  repository: https://github.com/langbot-app/LangBot/tree/master/plugins/misc/GeneralParsers
+  repository: https://github.com/dannyj0191/GeneralParsers
   version: 0.1.14
   description:
     en_US: General Parsers - Extract text from PDF, Word, Markdown, HTML, TXT, and
